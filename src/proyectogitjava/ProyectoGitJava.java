@@ -16,6 +16,10 @@ public class ProyectoGitJava {
     public static void main(String[] args) {
         // TODO code application logic here
         System.out.println("Hola mundo con Git en NetBeans!");
+        
+        int resultado = sumar(4,6);
     }
-    
+    public static int sumar(int a, int b){
+        return a+b;
+    }
 }
